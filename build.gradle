@@ -1,0 +1,37 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'org.openjfx.javafxplugin' version '0.1.0'
+    id 'com.gradleup.shadow' version '8.3.0'
+}
+
+group = 'com.air'
+version = '1.1.0'
+
+repositories {
+    mavenCentral()
+}
+
+javafx {
+    version = "21.0.1"
+    modules = [ 'javafx.controls', 'javafx.media' ]
+}
+
+dependencies {
+    // Windows 64-bit native libraries
+    runtimeOnly "org.openjfx:javafx-graphics:21.0.1:win"
+    runtimeOnly "org.openjfx:javafx-media:21.0.1:win"
+
+    // Apple Silicon (macOS aarch64) native libraries
+    runtimeOnly "org.openjfx:javafx-graphics:21.0.1:mac-aarch64"
+    runtimeOnly "org.openjfx:javafx-media:21.0.1:mac-aarch64"
+}
+
+application {
+    mainClass = 'com.air.player.MainLauncher'
+}
+
+shadowJar {
+    archiveBaseName.set('air-player')
+    archiveClassifier.set('all')
+}

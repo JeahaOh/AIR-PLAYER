@@ -1,0 +1,116 @@
+########################################
+# Java
+########################################
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+########################################
+# Gradle
+########################################
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+gradle-app.setting
+# Local Gradle caches (optional but common)
+# **/.gradle/
+
+########################################
+# IntelliJ IDEA
+########################################
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+# IntelliJ build caches
+/.idea/**/workspace.xml
+/.idea/**/tasks.xml
+/.idea/**/usage.statistics.xml
+/.idea/**/dictionaries
+/.idea/**/shelf
+/.idea/**/aws.xml
+/.idea/**/contentModel.xml
+/.idea/**/dataSources/
+# IntelliJ + Gradle
+/.idea/**/gradle.xml
+/.idea/**/jarRepositories.xml
+# IntelliJ run configs (보통 공유 안 함)
+.idea/runConfigurations/
+
+########################################
+# VSCode
+########################################
+.vscode/
+*.code-workspace
+.history/
+# Java extension
+.settings/
+.classpath
+.project
+
+########################################
+# OS - macOS
+########################################
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+########################################
+# OS - Windows
+########################################
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+########################################
+# OS - Linux
+########################################
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+########################################
+# Logs & temp
+########################################
+logs/
+*.tmp
+*.temp
+*.swp
+*.swo
+
+########################################
+# Security / local env
+########################################
+.env
+.env.*
+*.pem
+*.key
+
+########################################
+# Misc (IDE/tool generated)
+########################################
+*.orig
+*.bak
